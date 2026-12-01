@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/2UHaUGu1OG/0"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ManuScriptxHub/Huss/refs/heads/main/Hussloader"))()
